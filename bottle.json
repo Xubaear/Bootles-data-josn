@@ -1,0 +1,94 @@
+{
+  "bottles": [
+    {
+      "id": "btl-001",
+      "brand": "AquaFlow",
+      "color": "Midnight Blue",
+      "material": "Stainless Steel",
+      "capacity_ml": 750,
+      "price_usd": 29.99,
+      "img_url": "https://example.com/images/aquaflow-voyager-750.jpg"
+    },
+    {
+      "id": "btl-002",
+      "brand": "PureSip",
+      "color": "Clear with Teal Sleeve",
+      "material": "Glass",
+      "capacity_ml": 500,
+      "price_usd": 22.5,
+      "img_url": "https://example.com/images/puresip-glass-500.jpg"
+    },
+    {
+      "id": "btl-003",
+      "brand": "HydraKid",
+      "color": "Sunshine Yellow",
+      "material": "Tritan Plastic",
+      "capacity_ml": 400,
+      "price_usd": 12.99,
+      "img_url": "https://example.com/images/hydrakid-sprout-400.jpg"
+    },
+    {
+      "id": "btl-004",
+      "brand": "TrailForge",
+      "color": "Forest Green",
+      "material": "Aluminum",
+      "capacity_ml": 1000,
+      "price_usd": 18.0,
+      "img_url": "https://example.com/images/trailforge-hiker-1000.jpg"
+    },
+    {
+      "id": "btl-005",
+      "brand": "EcoLoop",
+      "color": "Charcoal",
+      "material": "Silicone",
+      "capacity_ml": 600,
+      "price_usd": 16.75,
+      "img_url": "https://example.com/images/ecoloop-collapsible-600.jpg"
+    },
+    {
+      "id": "btl-006",
+      "brand": "CoolSip",
+      "color": "Ocean Blue",
+      "material": "Plastic",
+      "capacity_ml": 700,
+      "price_usd": 14.5,
+      "img_url": "https://example.com/images/coolsip-700.jpg"
+    },
+    {
+      "id": "btl-007",
+      "brand": "SteelMate",
+      "color": "Black Matte",
+      "material": "Stainless Steel",
+      "capacity_ml": 1200,
+      "price_usd": 34.99,
+      "img_url": "https://example.com/images/steelmate-1200.jpg"
+    },
+    {
+      "id": "btl-008",
+      "brand": "GlassPure",
+      "color": "Transparent with Green Cap",
+      "material": "Glass",
+      "capacity_ml": 450,
+      "price_usd": 19.99,
+      "img_url": "https://example.com/images/glasspure-450.jpg"
+    },
+    {
+      "id": "btl-009",
+      "brand": "HydroMax",
+      "color": "Silver",
+      "material": "Aluminum",
+      "capacity_ml": 900,
+      "price_usd": 21.75,
+      "img_url": "https://example.com/images/hydromax-900.jpg"
+    },
+    {
+      "id": "btl-010",
+      "brand": "FlexiBottle",
+      "color": "Red",
+      "material": "Silicone",
+      "capacity_ml": 550,
+      "price_usd": 15.25,
+      "img_url": "https://example.com/images/flexibottle-550.jpg"
+    }
+  ]
+}
